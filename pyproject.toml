@@ -1,0 +1,10 @@
+[project]
+name = "python-uv-backend-archetype"
+version = "0.1.0"
+description = "Arquetipo backend en Python basado en uv + Docker"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.127.0",
+    "uvicorn[standard]>=0.40.0",
+]
